@@ -1,0 +1,354 @@
+[
+    {
+        "id": "1",
+        "name": "Doctor Strange Supreme",
+        "price": 4500,
+        "category": "Marvel",
+        "description": "Figura coleccionable Funko Pop de Doctor Strange Supreme del universo Marvel.",
+        "imageUrl": "Marvel - Doctor Strange Supreme.webp"
+    },
+    {
+        "id": "2",
+        "name": "Spider-Man No Way Home",
+        "price": 4200,
+        "category": "Marvel",
+        "description": "Figura Chase exclusiva de Spider-Man de la película No Way Home.",
+        "imageUrl": "funko-chase-marvel-spider-man-no-way-home-spider-man.webp"
+    },
+    {
+        "id": "3",
+        "name": "Hawkeye Yelena",
+        "price": 3800,
+        "category": "Marvel",
+        "description": "Figura Chase de Yelena Belova de la serie Hawkeye.",
+        "imageUrl": "funko-pop-chase-marvel-hawkeye-yelena.webp"
+    },
+    {
+        "id": "4",
+        "name": "Ariel",
+        "price": 3500,
+        "category": "Disney",
+        "description": "Figura Funko Pop de Ariel, la Sirenita de Disney.",
+        "imageUrl": "funko-pop-disney-ariel.webp"
+    },
+    {
+        "id": "5",
+        "name": "Ursula Diamond Collection",
+        "price": 5000,
+        "category": "Disney",
+        "description": "Edición exclusiva Diamond Collection de Úrsula de La Sirenita.",
+        "imageUrl": "funko-pop-disney-diamond-collection-the-little-mermaid-exclusive-ursula.webp"
+    },
+    {
+        "id": "6",
+        "name": "Mirabel Madrigal",
+        "price": 3600,
+        "category": "Disney",
+        "description": "Figura de Mirabel Madrigal de la película Encanto.",
+        "imageUrl": "funko-pop-disney-encanto-mirabel-madrigal.webp"
+    },
+    {
+        "id": "7",
+        "name": "Stitch",
+        "price": 3900,
+        "category": "Disney",
+        "description": "Adorable figura de Stitch de la película Lilo & Stitch.",
+        "imageUrl": "funko-pop-disney-lilo-e-stitch-stitch.webp"
+    },
+    {
+        "id": "8",
+        "name": "Simba",
+        "price": 3700,
+        "category": "Disney",
+        "description": "Figura del joven Simba de El Rey León.",
+        "imageUrl": "funko-pop-disney-lion-king-simba.webp"
+    },
+    {
+        "id": "9",
+        "name": "Alberto Scorfano",
+        "price": 3400,
+        "category": "Disney",
+        "description": "Figura de Alberto Scorfano de la película Luca.",
+        "imageUrl": "funko-pop-disney-luca-alberto-scorfano.webp"
+    },
+    {
+        "id": "10",
+        "name": "Luca Paguro",
+        "price": 3400,
+        "category": "Disney",
+        "description": "Figura de Luca Paguro en su versión terrestre.",
+        "imageUrl": "funko-pop-disney-luca-luca-paguro-land.webp"
+    },
+    {
+        "id": "11",
+        "name": "Pocahontas",
+        "price": 3800,
+        "category": "Disney",
+        "description": "Figura Ultimate Princess de Pocahontas.",
+        "imageUrl": "funko-pop-disney-ultimate-princess-pocahontas.webp"
+    },
+    {
+        "id": "12",
+        "name": "Carl",
+        "price": 4100,
+        "category": "Disney",
+        "description": "Figura del entrañable Carl Fredricksen de Up.",
+        "imageUrl": "funko-pop-disney-up-carl.webp"
+    },
+    {
+        "id": "13",
+        "name": "Cruella De Vil",
+        "price": 3900,
+        "category": "Disney",
+        "description": "Figura de la villana Cruella De Vil.",
+        "imageUrl": "funko-pop-disney-villains-cruella-de-vil.webp"
+    },
+    {
+        "id": "14",
+        "name": "Asha con Estrella",
+        "price": 4200,
+        "category": "Disney",
+        "description": "Figura de Asha acompañada por Estrella de la película Wish.",
+        "imageUrl": "funko-pop-disney-wish-asha-with-star.webp"
+    },
+    {
+        "id": "15",
+        "name": "Mantis",
+        "price": 4000,
+        "category": "Marvel",
+        "description": "Figura de Mantis de Guardianes de la Galaxia Vol. 3.",
+        "imageUrl": "funko-pop-guardians-of-the-galaxy-vol-3-mantis.webp"
+    },
+    {
+        "id": "16",
+        "name": "Albus Dumbledore",
+        "price": 4300,
+        "category": "Harry Potter",
+        "description": "Figura del director de Hogwarts, Albus Dumbledore.",
+        "imageUrl": "funko-pop-harry-potter-albus-dumbledore.webp"
+    },
+    {
+        "id": "17",
+        "name": "Hermione Granger",
+        "price": 4300,
+        "category": "Harry Potter",
+        "description": "Figura de la brillante bruja Hermione Granger.",
+        "imageUrl": "funko-pop-harry-potter-hermione-granger.webp"
+    },
+    {
+        "id": "18",
+        "name": "Ron Weasley",
+        "price": 4200,
+        "category": "Harry Potter",
+        "description": "Figura de Ron Weasley, el leal amigo de Harry.",
+        "imageUrl": "funko-pop-harry-potter-ron-weasley.webp"
+    },
+    {
+        "id": "19",
+        "name": "Harry Potter",
+        "price": 4500,
+        "category": "Harry Potter",
+        "description": "Figura clásica de Harry Potter con su varita.",
+        "imageUrl": "funko-pop-harry-potter.webp"
+    },
+    {
+        "id": "20",
+        "name": "Captain Marvel",
+        "price": 4800,
+        "category": "Marvel",
+        "description": "Edición exclusiva 80 años de Captain Marvel.",
+        "imageUrl": "funko-pop-marvel-80-years-exclusive-nycc-2019-captain-marvel-mar-vell.webp"
+    },
+    {
+        "id": "21",
+        "name": "Captain America",
+        "price": 4600,
+        "category": "Marvel",
+        "description": "Figura de Captain America de Avengers: Endgame.",
+        "imageUrl": "funko-pop-marvel-avengers-endgame-captain-america.webp"
+    },
+    {
+        "id": "22",
+        "name": "Groot",
+        "price": 4000,
+        "category": "Marvel",
+        "description": "Figura de Groot adolescente de Infinity War.",
+        "imageUrl": "funko-pop-marvel-avengers-infinity-war-groot.webp"
+    },
+    {
+        "id": "23",
+        "name": "Ms. Marvel",
+        "price": 3900,
+        "category": "Marvel",
+        "description": "Figura de Kamala Khan como Ms. Marvel.",
+        "imageUrl": "funko-pop-marvel-ms-marvel-kamala-khan.webp"
+    },
+    {
+        "id": "24",
+        "name": "Magneto",
+        "price": 4400,
+        "category": "Marvel",
+        "description": "Figura de Magneto de la colección Marvel Rivals.",
+        "imageUrl": "funko-pop-marvel-rivals-magneto.webp"
+    },
+    {
+        "id": "25",
+        "name": "Galacta",
+        "price": 5200,
+        "category": "Marvel",
+        "description": "Figura Super Sized de Galacta de Marvel Rivals.",
+        "imageUrl": "funko-pop-marvel-rivals-super-sized-galacta.webp"
+    },
+    {
+        "id": "26",
+        "name": "Thor",
+        "price": 4700,
+        "category": "Marvel",
+        "description": "Figura exclusiva de Thor de Love and Thunder (SDCC 2023).",
+        "imageUrl": "funko-pop-marvel-thor-love-and-thunder-san-diego-comic-con-2023-thor.webp"
+    },
+    {
+        "id": "27",
+        "name": "Valkyrie",
+        "price": 4100,
+        "category": "Marvel",
+        "description": "Figura de Valkyrie de Thor: Love and Thunder.",
+        "imageUrl": "funko-pop-marvel-thor-love-and-thunder-valkyrie.webp"
+    },
+    {
+        "id": "28",
+        "name": "Yelena Belova",
+        "price": 3900,
+        "category": "Marvel",
+        "description": "Figura de Yelena Belova de Thunderbolts.",
+        "imageUrl": "funko-pop-marvel-thunderbolts-yelena-belova.webp"
+    },
+    {
+        "id": "29",
+        "name": "Venom",
+        "price": 4500,
+        "category": "Marvel",
+        "description": "Figura de Venom de la película Let There Be Carnage.",
+        "imageUrl": "funko-pop-marvel-venom-let-there-be-carnage.webp"
+    },
+    {
+        "id": "30",
+        "name": "Meilin Lee",
+        "price": 3600,
+        "category": "Disney",
+        "description": "Figura de Meilin Lee de la película Red.",
+        "imageUrl": "funko-pop-meilin-lee-turning-red-disney.webp"
+    },
+    {
+        "id": "31",
+        "name": "Boba Fett Retro",
+        "price": 5500,
+        "category": "Star Wars",
+        "description": "Edición 100 Aniversario de Boba Fett estilo retro.",
+        "imageUrl": "funko-pop-star-wars-100th-anniversary-exclusive-boba-fett-retro.webp"
+    },
+    {
+        "id": "32",
+        "name": "Boba Fett",
+        "price": 4800,
+        "category": "Star Wars",
+        "description": "Figura clásica del cazarrecompensas Boba Fett.",
+        "imageUrl": "funko-pop-star-wars-boba-fett.webp"
+    },
+    {
+        "id": "33",
+        "name": "Luke Skywalker Hoth",
+        "price": 4900,
+        "category": "Star Wars",
+        "description": "Figura exclusiva de Luke Skywalker en Hoth.",
+        "imageUrl": "funko-pop-star-wars-exclusive-broche-luke-skywalker-hoth.webp"
+    },
+    {
+        "id": "34",
+        "name": "Ahsoka",
+        "price": 5100,
+        "category": "Star Wars",
+        "description": "Figura con luces y sonidos de Ahsoka Tano.",
+        "imageUrl": "funko-pop-star-wars-light-and-sounds-ahsoka.webp"
+    },
+    {
+        "id": "35",
+        "name": "Darth Vader",
+        "price": 5300,
+        "category": "Star Wars",
+        "description": "Figura con luces y sonidos de Darth Vader.",
+        "imageUrl": "funko-pop-star-wars-light-and-sounds-darth-vader.webp"
+    },
+    {
+        "id": "36",
+        "name": "Tala Durith",
+        "price": 3800,
+        "category": "Star Wars",
+        "description": "Figura de Tala Durith de la serie Obi-Wan Kenobi.",
+        "imageUrl": "funko-pop-star-wars-obi-wan-kenobi-tala-durith.webp"
+    },
+    {
+        "id": "37",
+        "name": "Paige",
+        "price": 3700,
+        "category": "Star Wars",
+        "description": "Figura de Paige Tico de Star Wars.",
+        "imageUrl": "funko-pop-star-wars-paige.webp"
+    },
+    {
+        "id": "38",
+        "name": "Luke Skywalker Jedi",
+        "price": 4600,
+        "category": "Star Wars",
+        "description": "Edición 40 Aniversario de Return of the Jedi de Luke.",
+        "imageUrl": "funko-pop-star-wars-return-of-the-jedi-40th-anniversary-luke-skywalker.webp"
+    },
+    {
+        "id": "39",
+        "name": "Wicket",
+        "price": 4200,
+        "category": "Star Wars",
+        "description": "Edición 40 Aniversario de Wicket el Ewok.",
+        "imageUrl": "funko-pop-star-wars-return-of-the-jedi-40th-anniversary-wicket.webp"
+    },
+    {
+        "id": "40",
+        "name": "Grogu con Taza",
+        "price": 4500,
+        "category": "Star Wars",
+        "description": "Figura de Grogu (The Child) sosteniendo su taza.",
+        "imageUrl": "funko-pop-star-wars-the-child-with-cup.webp"
+    },
+    {
+        "id": "41",
+        "name": "Fennec Shand",
+        "price": 4000,
+        "category": "Star Wars",
+        "description": "Figura de la mercenaria Fennec Shand.",
+        "imageUrl": "funko-pop-star-wars-the-mandalorian-fennec-shand.webp"
+    },
+    {
+        "id": "42",
+        "name": "Greef Karga",
+        "price": 3900,
+        "category": "Star Wars",
+        "description": "Figura de Greef Karga de The Mandalorian.",
+        "imageUrl": "funko-pop-star-wars-the-mandalorian-greef-karga.webp"
+    },
+    {
+        "id": "43",
+        "name": "Paz Vizsla",
+        "price": 4400,
+        "category": "Star Wars",
+        "description": "Figura del mandaloriano Paz Vizsla.",
+        "imageUrl": "funko-pop-star-wars-the-mandalorian-paz-vizsla.webp"
+    },
+    {
+        "id": "44",
+        "name": "El Cliente",
+        "price": 3800,
+        "category": "Star Wars",
+        "description": "Figura de El Cliente de The Mandalorian.",
+        "imageUrl": "funko-pop-star-wars-the-mandalorian-the-client.webp"
+    }
+]

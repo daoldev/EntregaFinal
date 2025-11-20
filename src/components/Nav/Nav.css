@@ -1,0 +1,38 @@
+nav {
+  width: 100%;
+  background-color: #333;
+  margin: 0;
+  padding: 0;
+  left: 0;
+}
+
+nav ul {
+  list-style: none;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 15px;
+}
+
+nav ul li a {
+  color: white;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+nav ul li a:hover {
+  text-decoration: underline;
+}
+
+.in-cart {
+  background-color: red;
+  font-size: 0.75rem;
+  font-weight: bold;
+  color: white;
+  border-radius: 50%;
+  padding: 0.25em 0.7em;
+  display: inline-flex;
+  min-width: 25px;
+  text-align:justify;
+  margin-left: 5px;
+}
